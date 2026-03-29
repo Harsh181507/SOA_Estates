@@ -83,7 +83,7 @@ fun SplashScreen(onNavigate: () -> Unit) {
 
             // 🔥 TEXT
             Text(
-                text = "SOA Estates",
+                text = "SOA Estate",
                 color = Color.White.copy(alpha = textAlpha.value),
                 fontSize = 26.sp,
                 fontWeight = FontWeight.Bold,
